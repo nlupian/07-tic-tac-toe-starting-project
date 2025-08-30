@@ -1,5 +1,13 @@
 function App() {
-  return <p>Comming Soon...</p>;
+  return (
+    <main>
+      <div id="game-container">
+        <ol></ol>
+        GAMEBOARD
+      </div>
+      LOG
+    </main>
+  );
 }
 
 export default App;
